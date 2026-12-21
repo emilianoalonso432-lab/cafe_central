@@ -4,77 +4,209 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Café Central | Un momento para vos</title>
+
+    <title>Café Central | Coffee & Moments</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
     <link rel="stylesheet" href="css/index.css">
 </head>
+
 <body>
 
-<header>
-    <a href="#inicio" class="logo">CAFE CENTRAL<span>.</span></a>
+<header class="header">
+    <a href="#inicio" class="logo">
+        CENTRAL<span>.</span>
+        <small>COFFEE HOUSE</small>
+    </a>
+
     <nav>
         <a href="#inicio">Inicio</a>
+        <a href="#historia">Nuestra historia</a>
         <a href="#menu">Menú</a>
-        <a href="#nosotros">Nosotros</a>
         <a href="#contacto">Contacto</a>
     </nav>
+
+    <a href="#menu" class="header-btn">DESCUBRÍ EL MENÚ ↗</a>
 </header>
 
+<main>
+
 <section class="hero" id="inicio">
-    <div class="hero-contenido">
-        <p class="subtitulo">CAFÉ DE ESPECIALIDAD</p>
-        <h1>Un buen café.<br>Un gran momento.</h1>
-        <p>Disfrutá de sabores únicos, pastelería artesanal y un espacio pensado para vos.</p>
-        <a href="#menu" class="btn">DESCUBRIR MENÚ</a>
-    </div>
-</section>
 
-<section class="menu" id="menu">
-    <p class="subtitulo">NUESTRA SELECCIÓN</p>
-    <h2>Favoritos de la casa</h2>
+    <div class="hero-overlay"></div>
 
-    <div class="productos">
-        <div class="producto">
-            <img src="https://images.unsplash.com/photo-1510707577719-ae7c14805e3a?w=600" alt="Café espresso">
-            <h3>Espresso</h3>
-            <p>Café intenso y tradicional.</p>
-            <strong>$2500</strong>
-        </div>
+    <div class="hero-content">
+        <p class="eyebrow">UN LUGAR · MIL MOMENTOS</p>
 
-        <div class="producto">
-            <img src="https://images.unsplash.com/photo-1570968915860-54d5c301fa9f?w=600" alt="Cappuccino">
-            <h3>Cappuccino</h3>
-            <p>Café con leche espumada.</p>
-            <strong>$3500</strong>
-        </div>
+        <h1>El arte de<br>
+        disfrutar un <em>buen café.</em></h1>
 
-        <div class="producto">
-            <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=600" alt="Pastelería">
-            <h3>Pastelería</h3>
-            <p>Delicias recién horneadas.</p>
-            <strong>$2000</strong>
+        <p class="hero-description">
+            Café de especialidad, sabores auténticos
+            y momentos que merecen quedarse.
+        </p>
+
+        <div class="hero-actions">
+            <a href="#menu" class="main-btn">EXPLORAR MENÚ ↗</a>
+            <a href="#historia" class="text-btn">CONOCÉ NUESTRA HISTORIA</a>
         </div>
     </div>
+
+    <div class="hero-bottom">
+        <span>BUENOS MOMENTOS COMIENZAN AQUÍ</span>
+        <span>SCROLL PARA DESCUBRIR ↓</span>
+    </div>
+
 </section>
 
-<section class="nosotros" id="nosotros">
-    <p class="subtitulo">MÁS QUE UN CAFÉ</p>
-    <h2>Un espacio para disfrutar</h2>
-    <p>En Café Central creemos que los mejores momentos comienzan con una buena taza de café. Te esperamos para compartir una experiencia especial.</p>
+<section class="intro" id="historia">
+
+    <div class="intro-image">
+        <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=1000"
+        alt="Preparación artesanal de café">
+    </div>
+
+    <div class="intro-text">
+        <p class="eyebrow">NUESTRA ESENCIA</p>
+
+        <h2>No es solamente<br>café. Es todo lo<br>que sucede alrededor.</h2>
+
+        <p>
+            Creamos un espacio donde el aroma del café,
+            la buena compañía y los pequeños detalles
+            se encuentran. Cada taza tiene una historia
+            y cada visita puede convertirse en un gran recuerdo.
+        </p>
+
+        <a href="#contacto" class="underlined-link">
+            VENÍ A CONOCERNOS ↗
+        </a>
+    </div>
+
 </section>
 
-<section class="contacto" id="contacto">
-    <h2>¿Nos visitás?</h2>
-    <p>Lunes a sábado | 08:00 a 20:00</p>
-    <a href="https://wa.me/5491100000000" class="btn" target="_blank" rel="noopener noreferrer">CONTACTANOS</a>
-    <p class="nota">Contacto de demostración</p>
+<section class="menu-section" id="menu">
+
+    <div class="section-heading">
+        <div>
+            <p class="eyebrow">HECHO PARA DISFRUTAR</p>
+            <h2>Nuestros favoritos<span>.</span></h2>
+        </div>
+
+        <p>Una selección de sabores<br>para cada momento del día.</p>
+    </div>
+
+    <div class="menu-grid">
+
+        <article class="menu-card">
+            <div class="menu-image">
+                <img src="https://images.unsplash.com/photo-1510707577719-ae7c14805e3a?w=800"
+                alt="Café espresso">
+                <span>01</span>
+            </div>
+            <div class="menu-info">
+                <div>
+                    <h3>Espresso</h3>
+                    <p>Intenso, auténtico y equilibrado.</p>
+                </div>
+                <strong>$2.500</strong>
+            </div>
+        </article>
+
+        <article class="menu-card">
+            <div class="menu-image">
+                <img src="https://images.unsplash.com/photo-1570968915860-54d5c301fa9f?w=800"
+                alt="Cappuccino">
+                <span>02</span>
+            </div>
+            <div class="menu-info">
+                <div>
+                    <h3>Cappuccino</h3>
+                    <p>Suave espuma y café de calidad.</p>
+                </div>
+                <strong>$3.500</strong>
+            </div>
+        </article>
+
+        <article class="menu-card">
+            <div class="menu-image">
+                <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=800"
+                alt="Pastelería artesanal">
+                <span>03</span>
+            </div>
+            <div class="menu-info">
+                <div>
+                    <h3>Pastelería</h3>
+                    <p>Pequeños placeres recién horneados.</p>
+                </div>
+                <strong>$2.000</strong>
+            </div>
+        </article>
+
+    </div>
+
+    <p class="demo-note">MENÚ Y PRECIOS ILUSTRATIVOS · PROYECTO DE DEMOSTRACIÓN</p>
+
 </section>
+
+<section class="quote-section">
+    <p class="eyebrow">HACÉ UNA PAUSA</p>
+    <h2>Los mejores momentos<br>merecen un buen café.</h2>
+    <span>CAFÉ CENTRAL · COFFEE HOUSE</span>
+</section>
+
+<section class="visit-section" id="contacto">
+
+    <div class="visit-text">
+        <p class="eyebrow">TE ESTAMOS ESPERANDO</p>
+        <h2>Tu próximo<br>momento favorito<br>empieza acá.</h2>
+
+        <p>
+            Vení a disfrutar de un buen café,
+            algo rico y un ambiente especial.
+        </p>
+
+        <a href="https://wa.me/5491100000000"
+        class="main-btn" target="_blank">
+            CONTACTANOS ↗
+        </a>
+
+        <small>CONTACTO DE DEMOSTRACIÓN</small>
+    </div>
+
+    <div class="visit-image">
+        <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=1000"
+        alt="Interior de cafetería">
+    </div>
+
+</section>
+
+</main>
 
 <footer>
-    <h3>CAFE CENTRAL</h3>
-    <p>Proyecto de demostración desarrollado por NEXORA.</p>
-    <p>© 2026 - Todos los derechos reservados.</p>
+    <div class="footer-top">
+        <a href="#inicio" class="logo">
+            CENTRAL<span>.</span>
+            <small>COFFEE HOUSE</small>
+        </a>
+
+        <p>Un café, un momento, una historia.</p>
+
+        <a href="#inicio">VOLVER ARRIBA ↑</a>
+    </div>
+
+    <div class="footer-bottom">
+        <span>© 2026 CAFÉ CENTRAL · PROYECTO DEMOSTRATIVO</span>
+        <span>DISEÑADO Y DESARROLLADO POR NEXORA</span>
+    </div>
 </footer>
 
 <script src="js/index.js"></script>
+
 </body>
 </html>
+
